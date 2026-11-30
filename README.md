@@ -1,13 +1,13 @@
 # PromoIndo
 
-Kumpulan promo, kode voucher, dan cashback Indonesia. Update otomatis setiap hari dari 21 akun Threads.
+Kumpulan promo, kode voucher, dan cashback Indonesia. Update otomatis tiap 6 jam dari 64 akun Threads.
 
 **Tech Stack:** HTML · CSS · JavaScript · Python (scraper) · GitHub Actions · Vercel
 
 ## Features
 
-- Agregasi promo dari 21 akun Threads
-- Update otomatis harian (08:00 WIB via GitHub Actions)
+- Agregasi promo dari 64 akun Threads
+- Update otomatis tiap 6 jam (GitHub Actions)
 - Frontend statis (tanpa build step)
 - Auto-deploy ke Vercel on push
 
@@ -25,7 +25,7 @@ cd public && python -m http.server 3000
 
 ```
 scripts/
-  scraper.py          → Fetch promo dari 21 akun Threads
+  scraper.py          → Fetch promo dari 64 akun Threads
 public/
   index.html          → Frontend
   data/promos.json    → Data promo (auto-generated)
