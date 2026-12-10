@@ -1,6 +1,6 @@
 [
   {
-    "id": "infopromo.jkt_73961",
+    "id": "infopromo.jkt_4500",
     "source": "@infopromo.jkt",
     "source_url": "https://www.threads.net/@infopromo.jkt",
     "text": "Kuy follow \n@infopromo.jkt\n buat yg gak mau ketinggalan promo area Jakarta.",
@@ -8,10 +8,10 @@
     "discount": null,
     "code": null,
     "valid_until": null,
-    "scraped_at": "2026-12-09T09:26:05.335236+00:00"
+    "scraped_at": "2026-12-10T02:33:45.238849+00:00"
   },
   {
-    "id": "infopromo.jkt_36999",
+    "id": "infopromo.jkt_53799",
     "source": "@infopromo.jkt",
     "source_url": "https://www.threads.net/@infopromo.jkt",
     "text": "One stop account to know all promotions around you.\nTag us to get featured or promote here for business inquiries. #infopromojkt",
@@ -19,10 +19,10 @@
     "discount": null,
     "code": null,
     "valid_until": null,
-    "scraped_at": "2026-12-09T09:26:05.335218+00:00"
+    "scraped_at": "2026-12-10T02:33:45.238808+00:00"
   },
   {
-    "id": "infopromo.jkt_69445",
+    "id": "infopromo.jkt_3077",
     "source": "@infopromo.jkt",
     "source_url": "https://www.threads.net/@infopromo.jkt",
     "text": "Login untuk melihat lebih banyak dari infopromo.jkt.",
@@ -30,10 +30,10 @@
     "discount": null,
     "code": null,
     "valid_until": null,
-    "scraped_at": "2026-12-09T09:26:05.335174+00:00"
+    "scraped_at": "2026-12-10T02:33:45.238729+00:00"
   },
   {
-    "id": "traveloka_50000",
+    "id": "traveloka_5056",
     "source": "@traveloka",
     "source_url": "https://www.threads.net/@traveloka",
     "text": "m.traveloka.com/en-ph/promotion",
@@ -41,21 +41,10 @@
     "discount": null,
     "code": null,
     "valid_until": null,
-    "scraped_at": "2026-12-09T09:22:59.417819+00:00"
+    "scraped_at": "2026-12-10T02:30:39.365105+00:00"
   },
   {
-    "id": "gofoodindonesia_36891",
-    "source": "@gofoodindonesia",
-    "source_url": "https://www.threads.net/@gofoodindonesia",
-    "text": "Kalau jajan, belinya pasti pake GoFood aja! Pilihannya banyak dan ada Flash Sale GAJIAAAN juga yang bikin kamu bisa tetep jajan dan waktu gajian terasa lebih panjang~",
-    "category": "makanan",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:22:18.742060+00:00"
-  },
-  {
-    "id": "gofoodindonesia_30245",
+    "id": "gofoodindonesia_51184",
     "source": "@gofoodindonesia",
     "source_url": "https://www.threads.net/@gofoodindonesia",
     "text": "Di GoFood ada section khusus makanan manis. Banyak banget pilihannya. Ditambah promo dari GoFood yang gak habis-habis. Cek GoFood sekarang!",
@@ -63,10 +52,10 @@
     "discount": null,
     "code": null,
     "valid_until": null,
-    "scraped_at": "2026-12-09T09:22:18.742015+00:00"
+    "scraped_at": "2026-12-10T02:29:53.942036+00:00"
   },
   {
-    "id": "gofoodindonesia_82499",
+    "id": "gofoodindonesia_39695",
     "source": "@gofoodindonesia",
     "source_url": "https://www.threads.net/@gofoodindonesia",
     "text": "Cek promonya di sini ya 👉🏻 gjk.id/Flash…",
@@ -74,7 +63,282 @@
     "discount": null,
     "code": null,
     "valid_until": null,
-    "scraped_at": "2026-12-09T09:22:18.741969+00:00"
+    "scraped_at": "2026-12-10T02:29:53.941983+00:00"
+  },
+  {
+    "id": "gofoodindonesia_58021",
+    "source": "@gofoodindonesia",
+    "source_url": "https://www.threads.net/@gofoodindonesia",
+    "text": "Kalau jajan, belinya pasti pake GoFood aja! Pilihannya banyak dan ada Flash Sale GAJIAAAN juga yang bikin kamu bisa tetep jajan dan waktu gajian terasa lebih panjang~",
+    "category": "makanan",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:29:53.941921+00:00"
+  },
+  {
+    "id": "grabfoodid_19897",
+    "source": "@grabfoodid",
+    "source_url": "https://www.threads.net/@grabfoodid",
+    "text": "Namanya hidup udah banyak pilihan😝  Jangan bingung pilah-pilih lagi, karena dengan GrabFood kamu tinggal order dan nikmatin Diskon Puas s.d. 50%. Lebih PUAS buat member GrabUnlimited! \nBuruan pesan sekarang!",
+    "category": "makanan",
+    "discount": "50%",
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:29:38.492214+00:00"
+  },
+  {
+    "id": "grabfoodid_64783",
+    "source": "@grabfoodid",
+    "source_url": "https://www.threads.net/@grabfoodid",
+    "text": "Mohon mangap 🙏 Sekarang semua bisa dapet diskonnya! 🤤 Nikmati Diskon Puas MAX s.d. 35% + Ongkir Termurah di ribuan resto. Diskonnya buat semua, bikin kamu auto kenyang & happy. Siap-siap mangap selebar-lebarnya! 🍕🍗",
+    "category": "makanan",
+    "discount": "35%",
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:29:38.492128+00:00"
+  },
+  {
+    "id": "bukalapak_44245",
+    "source": "@bukalapak",
+    "source_url": "https://www.threads.net/@bukalapak",
+    "text": "bukalapak.com/promo-campaign/tajir",
+    "category": "lainnya",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:28:25.446002+00:00"
+  },
+  {
+    "id": "lazada_id_45837",
+    "source": "@lazada_id",
+    "source_url": "https://www.threads.net/@lazada_id",
+    "text": "POV: Padel plan kamu aman karena kita traktir main padel di Social Padel House & dapet Voucher Belanja 500rb 🧘‍♀️🎾👟",
+    "category": "belanja",
+    "discount": null,
+    "code": "BELANJA",
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:27:41.516284+00:00"
+  },
+  {
+    "id": "shopee_id_95129",
+    "source": "@shopee_id",
+    "source_url": "https://www.threads.net/@shopee_id",
+    "text": "ABSEN YANG BELUM MAKAN SIANG!!! 🗣️\nModal Rp10.000 udah bisa makan ayam KFC + nasi + minum. Dari harga Rp39.001 jadi cuma Rp10.000 khusus anak ShopeeVIP! 😭\nPromonya LIVE jam 11:00 siang HARI INI, buruan serbu sebelum kehabisan! 🍗👀",
+    "category": "makanan",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:27:23.020186+00:00"
+  },
+  {
+    "id": "shopee_id_1367",
+    "source": "@shopee_id",
+    "source_url": "https://www.threads.net/@shopee_id",
+    "text": "Beli Semua di Shopee, Lebih Hemat Lebih Cepat!\n#ShopeeID",
+    "category": "belanja",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:27:23.020086+00:00"
+  },
+  {
+    "id": "tokopedia_36923",
+    "source": "@tokopedia",
+    "source_url": "https://www.threads.net/@tokopedia",
+    "text": "Selain belanja, kamu juga bisa ikutin banyak aktivitas menarik di For You Beauty weekend ini! Kapan lagi belanja banyak bisa dapetin Dyson Airwrap gratisssss🤩",
+    "category": "belanja",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:27:07.456968+00:00"
+  },
+  {
+    "id": "tokopedia_14645",
+    "source": "@tokopedia",
+    "source_url": "https://www.threads.net/@tokopedia",
+    "text": "🗓️6-8 September 2024\n📍Laguna Atrium Central Park, Lt. G\n💸Semua produk diskon s.d 90%",
+    "category": "belanja",
+    "discount": "90%",
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:27:07.456907+00:00"
+  },
+  {
+    "id": "tokopedia_72814",
+    "source": "@tokopedia",
+    "source_url": "https://www.threads.net/@tokopedia",
+    "text": "Karnaaa banyak brand keche badayyy, diskonnya juga s.d 90% loh shayyy🥰",
+    "category": "belanja",
+    "discount": "90%",
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:27:07.456847+00:00"
+  },
+  {
+    "id": "grabid_68271",
+    "source": "@grabid",
+    "source_url": "https://www.threads.net/@grabid",
+    "text": "🍔 GrabFood: Diskon hingga 55%\n🛒 GrabMart: Diskon hingga Rp60 ribu\n⚡ Grab Pulsa & Bills: Token listrik Rp5 ribu\n🍽️ Grab Dine Out: Diskon hingga 63%\n🚗 GrabCar Plus & Premium: Diskon s.d 50% | Kode: GRABJIAN\n📦 GrabExpress: Diskon s.d Rp11 ribu | Kode: KIRIMYUK\n🏍️ GrabBike Hemat: Paket PaHe, langganan tarif Rp7ribuan, GRATIS coba 1 bulan!\n💚 GrabUnlimited: GRATIS 2 minggu!",
+    "category": "makanan",
+    "discount": "55%",
+    "code": "GRABJIAN",
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:26:50.168987+00:00"
+  },
+  {
+    "id": "grabid_23425",
+    "source": "@grabid",
+    "source_url": "https://www.threads.net/@grabid",
+    "text": "PROMO GRABJIAN 💸\nSaatnya jajan, belanja, jalan-jalan, sampe kirim paket ada semua!",
+    "category": "belanja",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:26:50.168843+00:00"
+  },
+  {
+    "id": "dana.id_20437",
+    "source": "@dana.id",
+    "source_url": "https://www.threads.net/@dana.id",
+    "text": "dana.id Selamat kepada Pemenang Giveaway GTA VI tgl 26 Nov\n1. @pakarits\nPS5 + Voucher PlayStation Gift Card GTA VI\n2. @thereisnoeay\nVoucher PlayStation Gift Card GTA VI\n3. @anugrah_sh\nVoucher PlayStation Gift Card GTA VI\n4. @zakifagasf\nVoucher PlayStation Gift Card GTA VI\n5. @mochtyansufy\nVoucher PlayStation Gift Card GTA VI\n\nKonfirmasi via DM, dengan melampirkan nomor tlp yang terdaftar di DANA, alamat rumah, Foto NIK beserta No. NIK & eMail aktif agar kami bisa kirimkan hadiahnya. Terima kasih",
+    "category": "lainnya",
+    "discount": null,
+    "code": "PLAYSTATION",
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:24:46.740395+00:00"
+  },
+  {
+    "id": "shopeepay_id_27614",
+    "source": "@shopeepay_id",
+    "source_url": "https://www.threads.net/@shopeepay_id",
+    "text": "Sobat ShopeePay, yuk ikuti cara ini untuk nonton bioskop lebih hemat, karena ada diskon 50% untuk pembelian via aplikasi dan langsung di bioskop~~ 😍",
+    "category": "belanja",
+    "discount": "50%",
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:24:26.747005+00:00"
+  },
+  {
+    "id": "shopeepay_id_42013",
+    "source": "@shopeepay_id",
+    "source_url": "https://www.threads.net/@shopeepay_id",
+    "text": "Paling JOSJIS di akhir tahun! Aplikasi ShopeePay 12.12, ada traktiran HokBen dan Chatime,WAR Flash Sale RP1 hingga Pasti Cashback s.d. 100RB! 🤩",
+    "category": "makanan",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:24:26.746953+00:00"
+  },
+  {
+    "id": "shopeepay_id_83030",
+    "source": "@shopeepay_id",
+    "source_url": "https://www.threads.net/@shopeepay_id",
+    "text": "Siapa yang sudah cek promonya? Absen yuk! 🥳👇🏻\n#ShopeePay #AplikasiShopeePay #DompetSerbaBisa",
+    "category": "belanja",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:24:26.746890+00:00"
+  },
+  {
+    "id": "shopeepay_id_7303",
+    "source": "@shopeepay_id",
+    "source_url": "https://www.threads.net/@shopeepay_id",
+    "text": "Waspada modus kurir palsu, jangan asal klik link dan jangan pernah bagikan kode OTP, PIN, atau password kepada siapa pun.",
+    "category": "lainnya",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:24:26.746822+00:00"
+  },
+  {
+    "id": "gopayindonesia_19021",
+    "source": "@gopayindonesia",
+    "source_url": "https://www.threads.net/@gopayindonesia",
+    "text": "Absen anak GoPay NEXT, siapa yang dapet Point Coffee gratis pagi ini? 👀☕️\nYang udah redeem, pap kopinya di reply dong. Kepo kalian pilih menu apa~",
+    "category": "makanan",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:23:43.092113+00:00"
+  },
+  {
+    "id": "bankneocommerce_78999",
+    "source": "@bankneocommerce",
+    "source_url": "https://www.threads.net/@bankneocommerce",
+    "text": "neobank｜Official Account of Bank Neo Commerce | Berizin dan diawasi oleh Otoritas Jasa Keuangan | ☎️: 1500 190",
+    "category": "lainnya",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:20:33.344761+00:00"
+  },
+  {
+    "id": "bankneocommerce_23118",
+    "source": "@bankneocommerce",
+    "source_url": "https://www.threads.net/@bankneocommerce",
+    "text": "Neo tahu ada yang masih menunggu update iOS dan ada yang belum bisa masuk ke Discord. Maaf ya warga, semuanya masih dalam proses. Mohon bersabar, jangan sampai warungnya ditinggal mudik duluan.",
+    "category": "lainnya",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:20:33.344660+00:00"
+  },
+  {
+    "id": "bankneocommerce_77069",
+    "source": "@bankneocommerce",
+    "source_url": "https://www.threads.net/@bankneocommerce",
+    "text": "Nah, buat menebus kesabaran warga, Neo mau bagi-bagi traktiran GRATIS tanpa iklan!",
+    "category": "lainnya",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:20:33.344585+00:00"
+  },
+  {
+    "id": "bankbri_id_26780",
+    "source": "@bankbri_id",
+    "source_url": "https://www.threads.net/@bankbri_id",
+    "text": "Dapatkan diskon Rp300 ribu untuk minimum transaksi Rp2,75 juta di aplikasi tiket.com dengan BRI Debit, BRI Kartu Kredit, dan QRIS BRImo hingga 31 Desember 2026. Informasi selengkapnya tersedia di bbri.id/tiket…",
+    "category": "keuangan",
+    "discount": null,
+    "code": null,
+    "valid_until": "31 Desember 2026",
+    "scraped_at": "2026-12-10T02:10:27.566216+00:00"
+  },
+  {
+    "id": "bankbri_id_50676",
+    "source": "@bankbri_id",
+    "source_url": "https://www.threads.net/@bankbri_id",
+    "text": "Belanja berbagai kebutuhan sehari-hari melalui Klik Indomaret makin hemat dengan potongan 10% hingga Rp13.100 menggunakan BRI Debit. Berlaku untuk transaksi minimal Rp131 ribu pada 7–21 Desember 2026.",
+    "category": "belanja",
+    "discount": "10%",
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:10:27.566140+00:00"
+  },
+  {
+    "id": "bankbri_id_56147",
+    "source": "@bankbri_id",
+    "source_url": "https://www.threads.net/@bankbri_id",
+    "text": "Sobat BRI,\nHarbolnas 12.12 makin dekat!\nSudah siap berburu promo dan checkout wishlist incaranmu?",
+    "category": "kesehatan",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:10:27.566063+00:00"
+  },
+  {
+    "id": "bankbri_id_79400",
+    "source": "@bankbri_id",
+    "source_url": "https://www.threads.net/@bankbri_id",
+    "text": "#PromoMerchantBRI\n#BRImo\n#BRIDebit\n#BRIKartuKredit\n#MelayaniSepenuhHati",
+    "category": "keuangan",
+    "discount": null,
+    "code": null,
+    "valid_until": null,
+    "scraped_at": "2026-12-10T02:10:27.565997+00:00"
   },
   {
     "id": "grabfoodid_81086",
@@ -86,28 +350,6 @@
     "code": null,
     "valid_until": null,
     "scraped_at": "2026-12-09T09:22:02.989715+00:00"
-  },
-  {
-    "id": "grabfoodid_29208",
-    "source": "@grabfoodid",
-    "source_url": "https://www.threads.net/@grabfoodid",
-    "text": "Namanya hidup udah banyak pilihan😝  Jangan bingung pilah-pilih lagi, karena dengan GrabFood kamu tinggal order dan nikmatin Diskon Puas s.d. 50%. Lebih PUAS buat member GrabUnlimited! \nBuruan pesan sekarang!",
-    "category": "makanan",
-    "discount": "50%",
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:22:02.989679+00:00"
-  },
-  {
-    "id": "grabfoodid_67798",
-    "source": "@grabfoodid",
-    "source_url": "https://www.threads.net/@grabfoodid",
-    "text": "Mohon mangap 🙏 Sekarang semua bisa dapet diskonnya! 🤤 Nikmati Diskon Puas MAX s.d. 35% + Ongkir Termurah di ribuan resto. Diskonnya buat semua, bikin kamu auto kenyang & happy. Siap-siap mangap selebar-lebarnya! 🍕🍗",
-    "category": "makanan",
-    "discount": "35%",
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:22:02.989642+00:00"
   },
   {
     "id": "grabfoodid_48082",
@@ -132,83 +374,6 @@
     "scraped_at": "2026-12-09T09:22:02.989556+00:00"
   },
   {
-    "id": "bukalapak_6043",
-    "source": "@bukalapak",
-    "source_url": "https://www.threads.net/@bukalapak",
-    "text": "bukalapak.com/promo-campaign/tajir",
-    "category": "lainnya",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:20:46.004091+00:00"
-  },
-  {
-    "id": "lazada_id_50890",
-    "source": "@lazada_id",
-    "source_url": "https://www.threads.net/@lazada_id",
-    "text": "POV: Padel plan kamu aman karena kita traktir main padel di Social Padel House & dapet Voucher Belanja 500rb 🧘‍♀️🎾👟",
-    "category": "belanja",
-    "discount": null,
-    "code": "BELANJA",
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:20:03.058902+00:00"
-  },
-  {
-    "id": "shopee_id_75948",
-    "source": "@shopee_id",
-    "source_url": "https://www.threads.net/@shopee_id",
-    "text": "ABSEN YANG BELUM MAKAN SIANG!!! 🗣️\nModal Rp10.000 udah bisa makan ayam KFC + nasi + minum. Dari harga Rp39.001 jadi cuma Rp10.000 khusus anak ShopeeVIP! 😭\nPromonya LIVE jam 11:00 siang HARI INI, buruan serbu sebelum kehabisan! 🍗👀",
-    "category": "makanan",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:19:46.583853+00:00"
-  },
-  {
-    "id": "shopee_id_7680",
-    "source": "@shopee_id",
-    "source_url": "https://www.threads.net/@shopee_id",
-    "text": "Beli Semua di Shopee, Lebih Hemat Lebih Cepat!\n#ShopeeID",
-    "category": "belanja",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:19:46.583777+00:00"
-  },
-  {
-    "id": "tokopedia_93112",
-    "source": "@tokopedia",
-    "source_url": "https://www.threads.net/@tokopedia",
-    "text": "Selain belanja, kamu juga bisa ikutin banyak aktivitas menarik di For You Beauty weekend ini! Kapan lagi belanja banyak bisa dapetin Dyson Airwrap gratisssss🤩",
-    "category": "belanja",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:19:31.155837+00:00"
-  },
-  {
-    "id": "tokopedia_79086",
-    "source": "@tokopedia",
-    "source_url": "https://www.threads.net/@tokopedia",
-    "text": "Karnaaa banyak brand keche badayyy, diskonnya juga s.d 90% loh shayyy🥰",
-    "category": "belanja",
-    "discount": "90%",
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:19:31.155796+00:00"
-  },
-  {
-    "id": "tokopedia_51755",
-    "source": "@tokopedia",
-    "source_url": "https://www.threads.net/@tokopedia",
-    "text": "🗓️6-8 September 2024\n📍Laguna Atrium Central Park, Lt. G\n💸Semua produk diskon s.d 90%",
-    "category": "belanja",
-    "discount": "90%",
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:19:31.155776+00:00"
-  },
-  {
     "id": "tokopedia_25792",
     "source": "@tokopedia",
     "source_url": "https://www.threads.net/@tokopedia",
@@ -218,50 +383,6 @@
     "code": null,
     "valid_until": null,
     "scraped_at": "2026-12-09T09:19:31.155718+00:00"
-  },
-  {
-    "id": "grabid_24912",
-    "source": "@grabid",
-    "source_url": "https://www.threads.net/@grabid",
-    "text": "PROMO GRABJIAN 💸\nSaatnya jajan, belanja, jalan-jalan, sampe kirim paket ada semua!",
-    "category": "belanja",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:19:15.377481+00:00"
-  },
-  {
-    "id": "grabid_85184",
-    "source": "@grabid",
-    "source_url": "https://www.threads.net/@grabid",
-    "text": "🍔 GrabFood: Diskon hingga 55%\n🛒 GrabMart: Diskon hingga Rp60 ribu\n⚡ Grab Pulsa & Bills: Token listrik Rp5 ribu\n🍽️ Grab Dine Out: Diskon hingga 63%\n🚗 GrabCar Plus & Premium: Diskon s.d 50% | Kode: GRABJIAN\n📦 GrabExpress: Diskon s.d Rp11 ribu | Kode: KIRIMYUK\n🏍️ GrabBike Hemat: Paket PaHe, langganan tarif Rp7ribuan, GRATIS coba 1 bulan!\n💚 GrabUnlimited: GRATIS 2 minggu!",
-    "category": "makanan",
-    "discount": "55%",
-    "code": "GRABJIAN",
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:19:15.377422+00:00"
-  },
-  {
-    "id": "dana.id_40228",
-    "source": "@dana.id",
-    "source_url": "https://www.threads.net/@dana.id",
-    "text": "dana.id Selamat kepada Pemenang Giveaway GTA VI tgl 26 Nov\n1. @pakarits\nPS5 + Voucher PlayStation Gift Card GTA VI\n2. @thereisnoeay\nVoucher PlayStation Gift Card GTA VI\n3. @anugrah_sh\nVoucher PlayStation Gift Card GTA VI\n4. @zakifagasf\nVoucher PlayStation Gift Card GTA VI\n5. @mochtyansufy\nVoucher PlayStation Gift Card GTA VI\n\nKonfirmasi via DM, dengan melampirkan nomor tlp yang terdaftar di DANA, alamat rumah, Foto NIK beserta No. NIK & eMail aktif agar kami bisa kirimkan hadiahnya. Terima kasih",
-    "category": "lainnya",
-    "discount": null,
-    "code": "PLAYSTATION",
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:17:04.321003+00:00"
-  },
-  {
-    "id": "shopeepay_id_48983",
-    "source": "@shopeepay_id",
-    "source_url": "https://www.threads.net/@shopeepay_id",
-    "text": "Paling JOSJIS di akhir tahun! Aplikasi ShopeePay 12.12, ada traktiran HokBen dan Chatime,WAR Flash Sale RP1 hingga Pasti Cashback s.d. 100RB! 🤩",
-    "category": "makanan",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:16:49.533942+00:00"
   },
   {
     "id": "shopeepay_id_46420",
@@ -297,17 +418,6 @@
     "scraped_at": "2026-12-09T09:16:49.533829+00:00"
   },
   {
-    "id": "gopayindonesia_18618",
-    "source": "@gopayindonesia",
-    "source_url": "https://www.threads.net/@gopayindonesia",
-    "text": "Absen anak GoPay NEXT, siapa yang dapet Point Coffee gratis pagi ini? 👀☕️\nYang udah redeem, pap kopinya di reply dong. Kepo kalian pilih menu apa~",
-    "category": "makanan",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:16:06.557803+00:00"
-  },
-  {
     "id": "bankneocommerce_16561",
     "source": "@bankneocommerce",
     "source_url": "https://www.threads.net/@bankneocommerce",
@@ -317,17 +427,6 @@
     "code": null,
     "valid_until": null,
     "scraped_at": "2026-12-09T09:13:02.372172+00:00"
-  },
-  {
-    "id": "bankneocommerce_25008",
-    "source": "@bankneocommerce",
-    "source_url": "https://www.threads.net/@bankneocommerce",
-    "text": "neobank｜Official Account of Bank Neo Commerce | Berizin dan diawasi oleh Otoritas Jasa Keuangan | ☎️: 1500 190",
-    "category": "lainnya",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-09T09:13:02.372093+00:00"
   },
   {
     "id": "bankbri_id_89150",
@@ -471,17 +570,6 @@
     "code": "DAPAT",
     "valid_until": null,
     "scraped_at": "2026-12-08T09:39:54.156637+00:00"
-  },
-  {
-    "id": "bankbri_id_61234",
-    "source": "@bankbri_id",
-    "source_url": "https://www.threads.net/@bankbri_id",
-    "text": "#PromoMerchantBRI\n#BRImo\n#BRIDebit\n#BRIKartuKredit\n#MelayaniSepenuhHati",
-    "category": "keuangan",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-12-08T09:26:14.911871+00:00"
   },
   {
     "id": "bankbri_id_27984",
@@ -1505,17 +1593,6 @@
     "code": null,
     "valid_until": null,
     "scraped_at": "2026-11-30T18:13:24.274546+00:00"
-  },
-  {
-    "id": "bankbri_id_13328",
-    "source": "@bankbri_id",
-    "source_url": "https://www.threads.net/@bankbri_id",
-    "text": "Sobat BRI,\nHarbolnas 12.12 makin dekat!\nSudah siap berburu promo dan checkout wishlist incaranmu?",
-    "category": "kesehatan",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-11-30T18:03:33.860788+00:00"
   },
   {
     "id": "bankbri_id_7241",
@@ -5421,82 +5498,5 @@
     "code": null,
     "valid_until": "31 Desember 2026",
     "scraped_at": "2026-10-19T02:50:37.034631+00:00"
-  },
-  {
-    "id": "bankbri_id_39245",
-    "source": "@bankbri_id",
-    "source_url": "https://www.threads.net/@bankbri_id",
-    "text": "Dapatkan cashback 35% hingga Rp50 ribu dengan QRIS BRImo di Vilo Gelato dengan minimum transaksi Rp100ribu.",
-    "category": "keuangan",
-    "discount": "35%",
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-10-19T02:50:37.034565+00:00"
-  },
-  {
-    "id": "bankbri_id_88519",
-    "source": "@bankbri_id",
-    "source_url": "https://www.threads.net/@bankbri_id",
-    "text": "Promo berlaku setiap hari Senin–Jumat hingga 31 Desember 2026. Yuk, manjakan diri dengan gelato favoritmu dan nikmati promo spesial dari BRI!",
-    "category": "lainnya",
-    "discount": null,
-    "code": null,
-    "valid_until": "31 Desember 2026",
-    "scraped_at": "2026-10-19T02:50:37.034513+00:00"
-  },
-  {
-    "id": "bankbri_id_94765",
-    "source": "@bankbri_id",
-    "source_url": "https://www.threads.net/@bankbri_id",
-    "text": "Lengkapi perjalanan dengan beragam privilege eksklusif, mulai dari diskon tiket pesawat, hotel, belanja, hingga kuliner. Nikmati juga penawaran spesial untuk melengkapi gaya hidup Anda di Indonesia.",
-    "category": "belanja",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-10-19T02:50:37.034431+00:00"
-  },
-  {
-    "id": "shopeefood_id_89181",
-    "source": "@shopeefood_id",
-    "source_url": "https://www.threads.net/@shopeefood_id",
-    "text": "Biar nge-fest kamu makin maksimal, pasang pengingat buat mampir ke Booth ShopeeFood di Lake Area! Kamu bisa dapet 3 keuntungan gratis sekaligus: 🍦 Free Ice Cream, 📸 Free Photobooth, & 🎁 Free Merchandise Eksklusif!",
-    "category": "makanan",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-10-18T15:34:46.780842+00:00"
-  },
-  {
-    "id": "shopeefood_id_32340",
-    "source": "@shopeefood_id",
-    "source_url": "https://www.threads.net/@shopeefood_id",
-    "text": "Gak cuma itu, kamu juga bisa kulineran makin hemat tanpa antre pakai ShopeeFood Pickup dengan promo Diskon s.d. 50RB Semua Menu! Bookmark tweet ini biar gak lupa mampir tanggal 16-18 Oktober nanti ya! 👋🧡",
-    "category": "makanan",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-10-18T15:34:46.780689+00:00"
-  },
-  {
-    "id": "bankbri_id_64113",
-    "source": "@bankbri_id",
-    "source_url": "https://www.threads.net/@bankbri_id",
-    "text": "Nikmati cashback 10% hingga Rp15 ribu dengan min. transaksi Rp150 ribu dengan QRIS BRImo.",
-    "category": "keuangan",
-    "discount": "10%",
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-10-18T10:14:25.119911+00:00"
-  },
-  {
-    "id": "bankbri_id_83316",
-    "source": "@bankbri_id",
-    "source_url": "https://www.threads.net/@bankbri_id",
-    "text": "Sobat BRI, belanja kebutuhan kesehatan di Mitrasana Klinik & Apotek kini makin hemat dengan promo spesial BRI.",
-    "category": "kesehatan",
-    "discount": null,
-    "code": null,
-    "valid_until": null,
-    "scraped_at": "2026-10-18T10:14:25.119891+00:00"
   }
 ]
