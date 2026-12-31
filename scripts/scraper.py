@@ -79,9 +79,10 @@ def classify(text):
 
 
 def extract_discount(text):
-    m = re.search(r'(\d+)\s*%', text)
-    if m:
-        return f"{m.group(1)}%"
+    # "cicilan 0%" is an installment plan, not a discount
+    for m in re.finditer(r'(\d+)\s*%', text):
+        if int(m.group(1)) > 0:
+            return f"{m.group(1)}%"
     if "gratis ongkir" in text.lower():
         return "Gratis Ongkir"
     if "buy 1" in text.lower() or "beli 1" in text.lower():
@@ -90,8 +91,10 @@ def extract_discount(text):
 
 
 def extract_code(text):
-    m = re.search(r'(?:kode|code|voucher|kupon)[:\s]*([A-Z0-9]{4,15})', text, re.IGNORECASE)
-    return m.group(1).upper() if m else None
+    # Only the keyword is case-insensitive. The code itself must be UPPERCASE/digits,
+    # otherwise "voucher belanja" would yield the code "BELANJA".
+    m = re.search(r'(?i:kode|code|voucher|kupon)(?:\s+(?i:promo|voucher|diskon|referral|kupon))?[:\s]*([A-Z0-9]{4,15})\b', text)
+    return m.group(1) if m else None
 
 
 def extract_valid_until(text):
@@ -101,29 +104,59 @@ def extract_valid_until(text):
     return m.group(1) if m else None
 
 
+def _keyword_pattern(kw):
+    # Match on word starts so "off" does not hit "coffee"/"official" and "0%" does not hit "10%".
+    # Short words must also end at a word boundary (optionally with -nya); longer ones allow suffixes (promosi, diskonnya).
+    start = r'(?<![a-z0-9])' + re.escape(kw)
+    if len(kw) <= 4 or not kw[-1].isalpha():
+        return start + r'(?:nya)?(?![a-z0-9])'
+    return start
+_PROMO_RE = re.compile('|'.join(_keyword_pattern(k) for k in PROMO_KEYWORDS))
 def is_promo_post(text):
-    t = text.lower()
-    return any(kw in t for kw in PROMO_KEYWORDS)
+    return _PROMO_RE.search(text.lower()) is not None
 
 
+_MONTHS = {"januari":1,"jan":1,"februari":2,"feb":2,"maret":3,"mar":3,"april":4,"apr":4,"mei":5,
+           "juni":6,"jun":6,"juli":7,"jul":7,"agustus":8,"agu":8,"agt":8,"ags":8,"september":9,"sep":9,"sept":9,
+           "oktober":10,"okt":10,"november":11,"nov":11,"desember":12,"des":12}
 def parse_date_id(s):
+    """Parse '31 Desember 2025', '31 Des 2025', '31/12/2025', '31-12-25'. None if unknown or invalid."""
+    from datetime import date
     if not s:
         return None
-    months = {"januari":1,"februari":2,"maret":3,"april":4,"mei":5,"juni":6,
-              "juli":7,"agustus":8,"september":9,"oktober":10,"november":11,"desember":12}
-    m = re.match(r'(\d{1,2})\s+(\w+)\s+(\d{4})', s.strip())
-    if m:
-        mon = months.get(m.group(2).lower())
-        if mon:
-            from datetime import date
-            return date(int(m.group(3)), mon, int(m.group(1)))
-    m2 = re.match(r'(\d{1,2})[/\-](\d{1,2})[/\-](\d{4})', s.strip())
-    if m2:
-        from datetime import date
-        return date(int(m2.group(3)), int(m2.group(2)), int(m2.group(1)))
+    s = s.strip()
+    try:
+        m = re.match(r'(\d{1,2})\s+(\w+)\s+(\d{2,4})$', s)
+        if m:
+            mon = _MONTHS.get(m.group(2).lower())
+            if not mon:
+                return None
+            y = int(m.group(3))
+            return date(y + 2000 if y < 100 else y, mon, int(m.group(1)))
+        m2 = re.match(r'(\d{1,2})[/\-](\d{1,2})[/\-](\d{2,4})$', s)
+        if m2:
+            y = int(m2.group(3))
+            return date(y + 2000 if y < 100 else y, int(m2.group(2)), int(m2.group(1)))
+    except ValueError:  # 31/02/2025, month 13, ...: treat as unknown, never crash the run
+        return None
     return None
-
-
+def merge_promos(new, existing, today, limit=500):
+    """Newest first, deduplicated by the first 80 chars of text, expired promos dropped, capped at `limit`."""
+    seen, unique = set(), []
+    for p in new + existing:
+        key = p.get("text", "")[:80]
+        if key not in seen:
+            seen.add(key)
+            unique.append(p)
+    unique.sort(key=lambda x: x.get("scraped_at", ""), reverse=True)
+    active = []
+    for p in unique:
+        vu = p.get("valid_until")
+        parsed = parse_date_id(vu) if vu else None
+        if parsed and parsed < today:
+            continue
+        active.append(p)
+    return active[:limit]
 # ─── Stealth browser config ─────────────────────────────────────────────────────
 USER_AGENTS = [
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
@@ -291,30 +324,7 @@ async def main_async():
             except json.JSONDecodeError:
                 existing = []
 
-    # Merge + deduplicate
-    seen = set()
-    unique = []
-    for p in all_promos + existing:
-        key = p.get("text", "")[:80]
-        if key not in seen:
-            seen.add(key)
-            unique.append(p)
-
-    # Sort newest first
-    unique.sort(key=lambda x: x.get("scraped_at", ""), reverse=True)
-
-    # Remove expired
-    today = datetime.now(timezone.utc).date()
-    active = []
-    for p in unique:
-        vu = p.get("valid_until")
-        if vu:
-            parsed = parse_date_id(vu)
-            if parsed and parsed < today:
-                continue
-        active.append(p)
-    unique = active[:500]
-
+    unique = merge_promos(all_promos, existing, datetime.now(timezone.utc).date())
     # Write
     with open(data_file, "w", encoding="utf-8") as f:
         json.dump(unique, f, ensure_ascii=False, indent=2)

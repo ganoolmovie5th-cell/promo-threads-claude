@@ -17,6 +17,9 @@ Kumpulan promo, kode voucher, dan cashback Indonesia. Update otomatis tiap 6 jam
 # Jalankan scraper manual
 python scripts/scraper.py
 
+# Tes fungsi murni scraper (tanpa dependensi)
+python -m unittest discover -s scripts -p 'test_*.py'
+
 # Serve frontend
 cd public && python -m http.server 3000
 ```
@@ -39,3 +42,7 @@ Connected to Vercel. Auto-deploy on push to main.
 ## License
 
 MIT
+
+## Catatan scraper
+
+Deteksi promo dan kode memakai batas kata ("coffee" bukan "off"). Kode promo harus HURUF BESAR atau angka 4-15 karakter. Tanggal kedaluwarsa yang tidak valid (mis. 31/02/2025) dianggap tidak diketahui dan tidak membuat run gagal. Cicilan 0% bukan diskon.
